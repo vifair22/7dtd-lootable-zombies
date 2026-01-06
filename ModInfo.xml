@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<xml>
+	<Name value="Lootable-Zombies-V1" />
+	<DisplayName value="Lootable Zombies V1" />
+	<Description value="Lootable Zombies for V1" />
+	<Author value="Stazza85" />
+	<Version value="1.2" />
+	<Description value="Lootable zombies (server-side friendly); updated naming and heavily nerfed loot drop rates for modern clients." />
+</xml>
